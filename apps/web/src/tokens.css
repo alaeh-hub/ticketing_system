@@ -1,0 +1,95 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-slide: cubic-bezier(0.4, 0, 0.2, 1); --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1560px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-dock: 350; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  --side-w: 244px; --control-h: 36px; --topbar-h: 60px;
+
+  /* BOSS: the gold of the crest on near-black. Dark is the home theme. */
+  --color-paper: oklch(14% 0.006 90);
+  --color-paper-2: oklch(18% 0.007 90);
+  --color-paper-3: oklch(23% 0.009 90);
+  --color-rule: oklch(29% 0.01 90);
+  --color-rule-soft: oklch(24% 0.009 90);
+  --color-ink: oklch(95% 0.008 90);
+  --color-ink-2: oklch(81% 0.01 90);
+  --color-muted: oklch(66% 0.012 90);
+
+  --color-accent: oklch(84% 0.165 92);
+  --color-accent-text: oklch(84% 0.165 92);
+  --color-accent-ink: oklch(18% 0.03 90);
+  --color-focus: oklch(84% 0.165 92);
+  --color-action: var(--color-accent);
+  --color-action-hover: oklch(89% 0.16 94);
+  --color-on-action: var(--color-accent-ink);
+  --color-tab: var(--color-accent);
+  --color-glow: oklch(84% 0.165 92 / 0.12);
+  --color-glow-strong: oklch(84% 0.165 92 / 0.22);
+
+  --color-error: oklch(70% 0.19 25);
+  --color-success: oklch(76% 0.15 152);
+  --color-info: oklch(76% 0.11 235);
+
+  --color-scrim: oklch(8% 0.005 90 / 0.7);
+  --color-glass: oklch(20% 0.008 90 / 0.72);
+  --color-glass-edge: oklch(100% 0 0 / 0.1);
+  --color-shadow: oklch(0% 0 0 / 0.5);
+
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --font-display: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-text: var(--font-sans);
+  --font-outlier: var(--font-mono);
+  --tracking-display: -0.025em;
+
+  /* Flat: no shadows, small radii. 8 panels, 6 cards and controls, 4 chips, 3 inline code */
+  --radius-panel: 8px; --radius-card: 6px; --radius-field: 6px; --radius-pill: 4px; --radius-code: 3px; --rule-hair: 1px;
+  --shadow-card: none;
+  --shadow-lift: none;
+
+  /* Status and priority carry meaning in hue and in shape, so they survive colour blindness */
+  --color-s-open: var(--color-muted);
+  --color-s-progress: var(--color-accent);
+  --color-s-review: var(--color-info);
+  --color-s-done: var(--color-success);
+  --color-p-low: var(--color-muted);
+  --color-p-medium: var(--color-ink-2);
+  --color-p-high: var(--color-accent);
+  --color-p-critical: var(--color-error);
+}
+
+:root[data-theme="light"] {
+  --color-paper: oklch(98.6% 0.004 90);
+  --color-paper-2: oklch(96.2% 0.005 90);
+  --color-paper-3: oklch(93% 0.007 90);
+  --color-rule: oklch(86% 0.009 90);
+  --color-rule-soft: oklch(91% 0.007 90);
+  --color-ink: oklch(21% 0.01 90);
+  --color-ink-2: oklch(37% 0.01 90);
+  --color-muted: oklch(49% 0.012 90);
+
+  --color-accent: oklch(84% 0.165 92);
+  --color-accent-text: oklch(46% 0.105 85);
+  --color-accent-ink: oklch(20% 0.03 90);
+  --color-focus: oklch(55% 0.13 85);
+  --color-action-hover: oklch(79% 0.165 90);
+  --color-glow: oklch(84% 0.165 92 / 0.2);
+  --color-glow-strong: oklch(84% 0.165 92 / 0.34);
+
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(48% 0.12 152);
+  --color-info: oklch(50% 0.12 245);
+
+  --color-scrim: oklch(30% 0.01 90 / 0.4);
+  --color-glass: oklch(99% 0.003 90 / 0.78);
+  --color-glass-edge: oklch(0% 0 0 / 0.1);
+  --color-shadow: oklch(30% 0.02 90 / 0.25);
+  --shadow-card: none;
+  --shadow-lift: none;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ticketing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev -w @ticketing/api\" \"npm run dev -w @ticketing/web\"",
+    "dev:api": "npm run dev -w @ticketing/api",
+    "dev:web": "npm run dev -w @ticketing/web",
+    "db:migrate": "npm run migrate -w @ticketing/api",
+    "db:seed": "npm run seed -w @ticketing/api",
+    "build": "npm run build -w @ticketing/web",
+    "start": "npm run start -w @ticketing/api",
+    "typecheck": "npm run typecheck -w @ticketing/shared && npm run typecheck -w @ticketing/api && npm run typecheck -w @ticketing/web",
+    "test": "npm run test -w @ticketing/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "typescript": "^5.6.3"
+  }
+}
